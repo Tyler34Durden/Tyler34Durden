@@ -26,4 +26,4 @@ Software engineer from Tripoli, Libya. I design and build mobile and web product
 
 ## Contact
 
-📧 mohey.mahmoud21@gmail.com · 📍 Tripoli, Libya
+📧 mohey.mahmoud21@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/mohey-aldeen-aghiela-2ba447310) · 📍 Tripoli, Libya
